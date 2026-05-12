@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "id": "2990c9f1-c489-4901-8c72-209e92c434cb",
+      "name": "Coffee (8 oz)",
+      "amount_mg": 95,
+      "consumed_at": "2026-05-12T11:30:00.000Z"
+    },
+    {
+      "id": "71067b5c-4ed1-432c-9920-1f3477e37242",
+      "name": "Coffee (8 oz)",
+      "amount_mg": 95,
+      "consumed_at": "2026-05-12T12:30:00.000Z"
+    },
+    {
+      "id": "b53bd839-695b-4439-809c-2412c165d1b4",
+      "name": "Latte",
+      "amount_mg": 63,
+      "consumed_at": "2026-05-12T15:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "bedtime": "22:00",
+    "wakeTime": "07:00",
+    "maxDaily": 400
+  }
+}
